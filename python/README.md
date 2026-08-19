@@ -1,10 +1,13 @@
-# L-moments UQ — Python port
+# LMomFit — Python implementation
 
-A Python port of the [LMomFit MATLAB toolbox](../README.md) one directory
-up: distribution-independent uncertainty quantification from scarce
-samples, including data with extremes, using L-moments. Same method,
-same 9 supported distribution families, plus an interactive Streamlit
-UI.
+The Python side of [LMomFit](../README.md): L-moment distribution
+fitting for small samples containing extremes. Same method and the same
+9 supported distribution families as the MATLAB toolbox one directory
+up, plus an interactive Streamlit UI.
+
+Installed with `pip install lmomfit`. Note that `app.py` and
+`demo_example.py` are repository scripts and are **not** included in the
+installed package — run them from a clone.
 
 **Validation.** Every parameter-estimation formula and
 distribution-parameterization/sign convention is validated against
@@ -50,7 +53,11 @@ python demo_example.py --no-show   # saves demo_example_output.png
 
 ## Run the interactive UI
 
+`app.py` ships with the repository, not with the installed package, so
+run it from a clone of this directory:
+
 ```bash
+pip install "lmomfit[ui]"
 streamlit run app.py
 ```
 

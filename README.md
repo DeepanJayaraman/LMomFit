@@ -51,6 +51,10 @@ pip install lmomfit            # core: NumPy + SciPy only
 pip install "lmomfit[ui]"      # adds Streamlit, matplotlib, pandas
 ```
 
+The `[ui]` extra installs the dependencies used by the Streamlit app and
+the demo script. Those two are repository scripts, not part of the
+installed package, so run them from a clone of this repository.
+
 Requires Python ≥ 3.9. Imports as `lmomfit` — a namespace distinct from the
 unrelated `lmoments` and `lmoments3` packages, and from `lmfit`, an unrelated
 least-squares minimisation package with a similar name.

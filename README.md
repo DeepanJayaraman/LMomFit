@@ -1,6 +1,6 @@
 # LMomFit: L-moment distribution fitting for small samples containing extremes
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21268119.svg)](https://doi.org/10.5281/zenodo.21268119)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22015613.svg)](https://doi.org/10.5281/zenodo.22015613)
 [![PyPI](https://img.shields.io/pypi/v/lmomfit)](https://pypi.org/project/lmomfit/)
 [![View on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/184220)
 
@@ -63,7 +63,7 @@ No installation beyond adding the folder to your path:
 addpath('path/to/LMomFit')
 ```
 
-**No toolboxes required.** Since 2.0.0 the toolbox depends only on functions
+**No toolboxes required.** The toolbox depends only on functions
 core to both MATLAB and Octave — `luq_dist.m` supplies closed-form
 PDF/CDF/inverse-CDF for all ten families, so the Statistics and Machine
 Learning Toolbox is no longer needed. The one exception is the optional
@@ -75,7 +75,7 @@ Developed and tested on MATLAB R2018b or later.
 ### GNU Octave
 
 ```
-pkg install octave/lmomfit-2.0.0.tar.gz
+pkg install octave/lmomfit-1.0.0.tar.gz
 pkg load lmomfit
 ```
 

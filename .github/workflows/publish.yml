@@ -5,7 +5,7 @@
 #   workflow: publish.yml, environment: pypi
 # Runs whenever a GitHub Release is published.
 #
-# NOTE (2.0.0 rename): the Trusted Publisher entry on PyPI must be
+# NOTE (initial release): the Trusted Publisher entry on PyPI must be
 # updated to the new repository name, and a *pending publisher* added
 # for the new `lmomfit` project before its first release — otherwise
 # this workflow fails at the upload step.

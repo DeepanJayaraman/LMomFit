@@ -21,7 +21,7 @@ DESCRIPTION.
 
 Install and check the result with:
 
-    octave --eval "pkg install octave/lmomfit-2.0.0.tar.gz"
+    octave --eval "pkg install octave/lmomfit-1.0.0.tar.gz"
     octave --eval "pkg load lmomfit; run('tests/octave_verify.m')"
 
 This is a Python script rather than a .m one so that the package can be

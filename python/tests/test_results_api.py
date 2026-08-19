@@ -1,4 +1,4 @@
-"""Tests for the result objects introduced in 2.0.0 and the fit-aware
+"""Tests for the result objects and the fit-aware
 divergence API.
 
 Two things are checked throughout: that the new attribute/method API does
@@ -295,7 +295,7 @@ def test_parameter_identify_agrees_with_fit_best(scarce_and_reference):
 
 def test_parameter_identify_skips_infeasible_candidates():
     """Real data whose nearest family has an invalid estimator must not
-    raise -- before 2.0.0 this crashed."""
+    raise -- in the predecessor L-UQ toolbox this crashed."""
     x = np.array([66., 70., 69., 68., 67., 72., 73., 70., 57., 63., 70.,
                   78., 67., 53., 67., 75., 70., 81., 76., 79., 75., 76., 58.])
     cands = parameter_identify(x, k=3)

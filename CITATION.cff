@@ -16,10 +16,10 @@ abstract: >-
   frequencies with an ambiguity flag instead of a single family. Parallel
   MATLAB and Python implementations expose the same functions.
 
-version: 2.0.0
+version: 1.0.0
 date-released: 2026-08-19
 license: MIT
-doi: 10.5281/zenodo.21268119
+doi: 10.5281/zenodo.22015613
 repository-code: "https://github.com/DeepanJayaraman/LMomFit"
 url: "https://github.com/DeepanJayaraman/LMomFit"
 

@@ -43,7 +43,7 @@ end
 global n_pass n_fail failures
 n_pass = 0; n_fail = 0; failures = {};
 
-% No `pkg load statistics` here: since version 2.0.0 the toolbox depends
+% No `pkg load statistics` here: the toolbox depends
 % only on functions core to both MATLAB and Octave. If any of these
 % checks starts failing with "'xyz' undefined", a Statistics-toolbox call
 % has crept back into the sources.

@@ -23,12 +23,12 @@
 % ranking is exhausted.
 %
 % This is the MATLAB counterpart of the Python parameter_identify and
-% behaves the same way. Before version 2.0.0 this function looped over
-% Identify_dist's output as though it returned K candidates; since
-% Identify_dist only ever returns the single closest family, any call
-% with K > 1 raised an index-out-of-bounds error, and K = 1 passed a
-% 1x1 cell rather than a char to Parameter_estimation. Both are fixed
-% here, and the output arguments have changed accordingly -- see NEWS.
+% behaves the same way. In the predecessor L-UQ toolbox this function
+% looped over Identify_dist's output as though it returned K candidates;
+% since Identify_dist only ever returns the single closest family, any
+% call with K > 1 raised an index-out-of-bounds error, and K = 1 passed
+% a 1x1 cell rather than a char to Parameter_estimation. Both are fixed
+% here, and the output arguments differ accordingly -- see NEWS.
 %
 % Copy right
 % ADOPT Lab, IIT Madras, India.

@@ -143,9 +143,9 @@ working.
 
 ## Differences from the MATLAB version
 
-Since 2.0.0 the two implementations are deliberately close: `JSDiv`,
-`KLDiv` and the new `KSStat` all take a fit and a raw sample in MATLAB
-too, and `parameter_identify` behaves the same way in both. What remains:
+The two implementations are deliberately close: `JSDiv`, `KLDiv` and
+`KSStat` all take a fit and a raw sample in MATLAB too, and
+`parameter_identify` behaves the same way in both. What remains:
 
 - Python returns result objects with methods; MATLAB returns multiple
   output arguments and structs, which is the idiomatic form there.

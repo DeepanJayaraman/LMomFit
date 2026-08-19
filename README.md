@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22015613.svg)](https://doi.org/10.5281/zenodo.22015613)
 [![PyPI](https://img.shields.io/pypi/v/lmomfit)](https://pypi.org/project/lmomfit/)
-[![View on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/184220)
+[![View on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/184453-lmomfit)
 
 **LMomFit** fits probability distributions to small samples that may contain
 genuine extreme observations, in parallel **MATLAB** and **Python**

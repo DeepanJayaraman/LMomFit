@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software itself and the accompanying paper."
+type: software
+
+title: "LMomFit: L-moment distribution fitting for small samples containing extremes"
+abstract: >-
+  LMomFit fits probability distributions to small samples that may contain
+  genuine extreme observations, using L-moments rather than conventional
+  product moments. It identifies a candidate family from the L-moment ratio
+  diagram, estimates its parameters in closed form under explicit domain
+  guards, and scores the fit against a maximum-likelihood alternative by
+  Kullback-Leibler or Jensen-Shannon divergence. Two components have no
+  counterpart in existing L-moment software: a guarded ranked-fallback
+  estimator that makes unattended automatic fitting safe inside outer loops,
+  and a bootstrap identification routine that reports family-selection
+  frequencies with an ambiguity flag instead of a single family. Parallel
+  MATLAB and Python implementations expose the same functions.
+
+version: 2.0.0
+date-released: 2026-08-19
+license: MIT
+doi: 10.5281/zenodo.21268119
+repository-code: "https://github.com/DeepanJayaraman/LMomFit"
+url: "https://github.com/DeepanJayaraman/LMomFit"
+
+authors:
+  - family-names: Jayaraman
+    given-names: Deepan
+    affiliation: "Department of Engineering Design, Indian Institute of Technology Madras"
+    email: deepanjayram@gmail.com
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # <-- add your ORCID
+  - family-names: Ramu
+    given-names: Palaniappan
+    affiliation: "Department of Engineering Design, Indian Institute of Technology Madras"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # <-- add ORCID
+
+keywords:
+  - L-moments
+  - distribution fitting
+  - extreme values
+  - small samples
+  - reliability
+  - uncertainty quantification
+  - MATLAB
+  - Python
+
+preferred-citation:
+  type: article
+  title: "L-moments-based uncertainty quantification for scarce samples including extremes"
+  journal: "Structural and Multidisciplinary Optimization"
+  volume: 64
+  issue: 2
+  start: 505
+  end: 539
+  year: 2021
+  doi: 10.1007/s00158-021-02930-2
+  authors:
+    - family-names: Jayaraman
+      given-names: Deepan
+    - family-names: Ramu
+      given-names: Palaniappan

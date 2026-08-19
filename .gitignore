@@ -12,5 +12,10 @@ python/dist/
 python/build/
 *.mltbx
 
-# Built Octave package; rebuild with octave/build_octave_package.py
+# The built Octave package is committed, because README tells users to
+# install from it and there is no release asset to attach it to.
+# Rebuild after changing any .m source:
+#   python octave/build_octave_package.py
+# Older versions are not kept.
 octave/*.tar.gz
+!octave/lmomfit-2.0.0.tar.gz

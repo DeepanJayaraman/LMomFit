@@ -1,4 +1,4 @@
-"""Streamlit UI for the L-moments based uncertainty quantification toolbox.
+"""Streamlit UI for LMomFit: L-moment distribution fitting.
 
 Run with:
     streamlit run app.py
@@ -13,7 +13,7 @@ from scipy import stats
 
 from lmomfit import identify_dist, parameter_estimation, pdf_l, cdf_l, js_div
 
-st.set_page_config(page_title="L-moments UQ", layout="wide")
+st.set_page_config(page_title="LMomFit", layout="wide")
 
 _MLE_DIST = {
     "uniform": stats.uniform,
@@ -27,10 +27,16 @@ _MLE_DIST = {
     "gamma": stats.gamma,
 }
 
-st.title("L-moments based Uncertainty Quantification")
+st.title(
+    "Software for L-Moment Distribution Fitting "
+    "from Small Samples Containing Extremes"
+)
 st.caption(
-    "Distribution-independent UQ for scarce samples, including extremes. "
-    "Python port of [DeepanJayaraman/LMomFit](https://github.com/DeepanJayaraman/LMomFit)."
+    "**LMomFit** — "
+    "[DeepanJayaraman/LMomFit](https://github.com/DeepanJayaraman/LMomFit). "
+    "Identify a distribution family from the L-moment ratio diagram, estimate "
+    "its parameters in closed form, and compare the fit against a "
+    "conventional-moment alternative."
 )
 
 # ---------------------------------------------------------------- Sidebar --
